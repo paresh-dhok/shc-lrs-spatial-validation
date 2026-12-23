@@ -1,0 +1,13 @@
+{
+  "target": "N",
+  "model": "CatBoost",
+  "best_params": {
+    "k_nb": 10,
+    "iterations": 500,
+    "learning_rate": 0.0224831270535195,
+    "depth": 8,
+    "l2_leaf_reg": 7.725378389307352,
+    "random_strength": 1.416145155592091,
+    "bagging_temperature": 0.020584494295802447
+  }
+}

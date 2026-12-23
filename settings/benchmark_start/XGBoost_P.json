@@ -1,0 +1,15 @@
+{
+  "target": "P",
+  "model": "XGBoost",
+  "best_params": {
+    "k_nb": 30,
+    "n_estimators": 800,
+    "learning_rate": 0.01948651940844982,
+    "max_depth": 6,
+    "min_child_weight": 1.9449783164565675,
+    "subsample": 0.744544614693459,
+    "colsample_bytree": 0.614544155014816,
+    "reg_lambda": 0.31254775354863085,
+    "reg_alpha": 3.0811255267063786
+  }
+}

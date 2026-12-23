@@ -1,0 +1,22 @@
+{
+  "model": "XGBoost",
+  "target": "N",
+  "n_trials": 80,
+  "inner_folds": 5,
+  "trials_complete": 60,
+  "trials_pruned": 20,
+  "inner_cv_R2_trial0": 0.8024394877583335,
+  "inner_cv_R2_best": 0.8035632427883741,
+  "best_trial": 53,
+  "best_params": {
+    "k_nb": 15,
+    "n_estimators": 500,
+    "learning_rate": 0.014931722300724497,
+    "max_depth": 7,
+    "min_child_weight": 21.233715974022424,
+    "subsample": 0.926610320956533,
+    "colsample_bytree": 0.5930699166534319,
+    "reg_lambda": 0.0012467662011089442,
+    "reg_alpha": 0.08284738691056201
+  }
+}

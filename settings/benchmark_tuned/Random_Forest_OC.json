@@ -1,0 +1,18 @@
+{
+  "model": "Random Forest",
+  "target": "OC",
+  "n_trials": 80,
+  "inner_folds": 5,
+  "trials_complete": 80,
+  "trials_pruned": 0,
+  "inner_cv_R2_trial0": 0.7267367415527909,
+  "inner_cv_R2_best": 0.7273582547953554,
+  "best_trial": 30,
+  "best_params": {
+    "k_nb": 20,
+    "n_estimators": 400,
+    "max_features": 0.33291969998197024,
+    "min_samples_leaf": 3,
+    "max_depth": 15
+  }
+}

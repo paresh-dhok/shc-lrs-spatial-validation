@@ -1,0 +1,18 @@
+{
+  "model": "MLP",
+  "target": "P",
+  "n_trials": 80,
+  "inner_folds": 5,
+  "trials_complete": 25,
+  "trials_pruned": 55,
+  "inner_cv_R2_trial0": 0.58935092140437,
+  "inner_cv_R2_best": 0.5971942819142526,
+  "best_trial": 29,
+  "best_params": {
+    "k_nb": 10,
+    "hidden": "256-128",
+    "alpha": 0.006856675438197893,
+    "learning_rate_init": 0.001286502390239944,
+    "batch_size": 64
+  }
+}

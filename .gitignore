@@ -1,0 +1,11 @@
+# data and results are created by the scripts
+data/*.parquet
+data/*.geojson*
+data/*.7z
+results/
+catboost_info/
+*.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

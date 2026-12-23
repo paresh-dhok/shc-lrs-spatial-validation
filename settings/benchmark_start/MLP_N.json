@@ -1,0 +1,11 @@
+{
+  "target": "N",
+  "model": "MLP",
+  "best_params": {
+    "k_nb": 20,
+    "hidden": "128-64",
+    "alpha": 0.00487883325218916,
+    "learning_rate_init": 0.0041902494252669545,
+    "batch_size": 64
+  }
+}

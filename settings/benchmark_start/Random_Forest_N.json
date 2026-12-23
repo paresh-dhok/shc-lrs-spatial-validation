@@ -1,0 +1,11 @@
+{
+  "target": "N",
+  "model": "Random Forest",
+  "best_params": {
+    "k_nb": 20,
+    "n_estimators": 400,
+    "max_features": 0.2532507746869756,
+    "min_samples_leaf": 4,
+    "max_depth": 15
+  }
+}

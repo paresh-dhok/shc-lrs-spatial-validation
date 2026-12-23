@@ -1,0 +1,21 @@
+{
+  "target": "OC",
+  "model": "LightGBM",
+  "n_trials": 80,
+  "inner_folds": 5,
+  "inner_cv_R2_start": 0.7189608245608934,
+  "inner_cv_R2_best": 0.72347317477992,
+  "best_params": {
+    "n_estimators": 2500,
+    "learning_rate": 0.011297760698207735,
+    "num_leaves": 31,
+    "max_depth": 4,
+    "min_child_samples": 12,
+    "subsample": 0.9419899583289685,
+    "colsample_bytree": 0.5877011531285008,
+    "reg_lambda": 0.16512134594378391,
+    "reg_alpha": 2.7350642861151204,
+    "k_nb": 20,
+    "subsample_freq": 1
+  }
+}

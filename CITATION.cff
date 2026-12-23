@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Soil nutrient prediction with local reference samples from Soil Health Card records in Maharashtra, India: random versus spatial validation"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Dhok
+    given-names: Paresh
+  - family-names: Mohite
+    given-names: Mihir
+  - family-names: Salunkhe
+    given-names: Heramb
+  - family-names: Aher
+    given-names: Harshvardhan
+  - family-names: Patel
+    given-names: Vibha
+    orcid: "https://orcid.org/0000-0002-9819-5840"
+  - family-names: Pardeshi
+    given-names: Prajakta
+keywords:
+  - soil health card
+  - spatial cross-validation
+  - Sentinel-2
+  - soil nutrients
+  - LightGBM

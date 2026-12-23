@@ -1,0 +1,20 @@
+{
+  "model": "CatBoost",
+  "target": "P",
+  "n_trials": 80,
+  "inner_folds": 5,
+  "trials_complete": 52,
+  "trials_pruned": 28,
+  "inner_cv_R2_trial0": 0.599726250139778,
+  "inner_cv_R2_best": 0.614551027256941,
+  "best_trial": 57,
+  "best_params": {
+    "k_nb": 5,
+    "iterations": 1500,
+    "learning_rate": 0.042403415778409705,
+    "depth": 8,
+    "l2_leaf_reg": 1.7472758335954626,
+    "random_strength": 0.22574519206889734,
+    "bagging_temperature": 0.8591549327946839
+  }
+}
